@@ -1,0 +1,113 @@
+  /* Container */
+  .exp-container {
+    background: #dae7f3;
+    padding: 22px;
+    border-radius: 14px;
+  }
+
+  .exp-title {
+    font-size: 1.6rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+  }
+
+  /* Timeline */
+  .exp-timeline {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .exp-card {
+    position: relative;
+    padding: 20px;
+    border-radius: 12px;
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    display: flex;
+    flex-direction: row;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+  }
+
+  /* Vertical line */
+  .exp-left-line {
+    width: 8px;
+    background: #e2e8f0;
+    border-radius: 10px;
+    margin-right: 18px;
+  }
+
+  /* Content */
+  .exp-content {
+    flex: 1;
+  }
+
+  .exp-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .exp-role {
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: #1e293b;
+  }
+
+  .exp-org {
+    color: #64748b;
+    margin-top: 2px;
+    margin-bottom: 6px;
+    font-size: 0.95rem;
+  }
+
+  .exp-dates {
+    color: #475569;
+    font-size: 0.9rem;
+    margin-bottom: 10px;
+  }
+
+  .exp-desc {
+    font-size: 0.95rem;
+    color: #334155;
+    margin-bottom: 14px;
+  }
+
+  /* Tags */
+  .tag-type {
+    padding: 5px 12px;
+    border-radius: 8px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    text-transform: capitalize;
+  }
+
+  .tag-type.project { background: #d1fae5; color: #047857; }
+  .tag-type.internship { background: #e0f2fe; color: #0369a1; }
+  .tag-type.organization { background: #f3e8ff; color: #7e22ce; }
+
+  .tag-current {
+    margin-left: 10px;
+    background: #e0f2fe;
+    color: #0369a1;
+    padding: 4px 10px;
+    border-radius: 6px;
+    font-size: 0.75rem;
+    font-weight: 600;
+  }
+
+  /* Technologies */
+  .exp-tech-list {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+
+  .exp-tech-tag {
+    background: #f1f5f9;
+    padding: 5px 10px;
+    border-radius: 6px;
+    font-size: 0.8rem;
+    font-weight: 500;
+    color: #475569;
+  }

@@ -1,0 +1,77 @@
+.profile-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 20px;
+  background: linear-gradient(135deg, #3d87e7, #5f9ef2);
+  padding: 30px;
+  border-radius: 20px;
+  color: white;
+}
+
+.profile-photo {
+  margin: auto;
+  width: 160px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 5px;
+}
+
+.profile-info {
+  flex: 1;
+}
+
+.name {
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.title {
+  font-size: 16px;
+  opacity: 0.9;
+  margin-top: -5px;
+}
+
+.badges {
+  margin: 10px 0;
+  display: flex;
+  gap: 10px;
+}
+
+.badge {
+  background: rgba(255, 255, 255, 0.205);
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+}
+
+.meta-row {
+  display: flex;
+  gap: 15px;
+  margin: 10px 0;
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+.location-row {
+  display: flex;
+  margin: 10px 0;
+  font-size: 14px;
+}
+
+.description {
+  margin: 10px 0 20px;
+}
+a {
+  text-decoration: none;
+}
+
+.btn-portfolio {
+  background: white;
+  color: #0676d9;
+  padding: 10px 18px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+}

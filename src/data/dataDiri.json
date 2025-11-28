@@ -1,0 +1,98 @@
+{
+  "id": 12,
+  "slug": "muhammad-l200230198",
+
+  "profile": {
+    "full_name": "Muhammad",
+    "nim": "L200230198",
+    "prodi": "Teknik Informatika",
+    "angkatan": "2023",
+    "photo_url": "muhammad.png",
+    "headline": "Fullstack Web Developer | React & Django Enthusiast | Data ",
+    "short_bio": "Mahasiswa UMS dengan minat pada pengembangan web fullstack.",
+    "location": "Surakarta, Jawa Tengah",
+    "portfolio_url": "https://drive.google.com/drive/folders/1WEAtkDdHDdQ3vfBnjbH6h4VAJUIGnPhG?usp=sharing"
+  },
+
+  "skills": [
+    {
+      "id": 1,
+      "name": "ReactJS",
+      "category": "technical",
+      "level": "advanced",
+      "is_main": true,
+      "years_of_experience": 2,
+      "icon_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg"
+    },
+    {
+      "id": 2,
+      "name": "Laravel",
+      "category": "technical",
+      "level": "advanced",
+      "is_main": true,
+      "years_of_experience": 1,
+      "icon_url": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/laravel/laravel-original.svg"
+    },
+    {
+      "id": 3,
+      "name": "Python",
+      "category": "technical",
+      "level": "intermediate",
+      "is_main": false,
+      "years_of_experience": 1,
+      "icon_url": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg"
+    },
+    {
+      "id": 4,
+      "name": "Tailwind CSS",
+      "category": "technical",
+      "level": "intermediate",
+      "is_main": false,
+      "icon_url": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg"
+    }
+  ],
+
+  "experiences": [
+    {
+      "id": 101,
+      "title": "Fullstack Web Developer",
+      "organization": "PT Firdaus Mulia Abadi",
+      "experience_type": "internship",
+      "start_date": "2025-07-01",
+      "end_date": null,
+      "is_current": true,
+      "description": "Mengembangkan sistem akuntansi berbasis web menggunakan laravel",
+      "technologies": ["Laravel", "Tailwind CSS"],
+      "image_url": "https://cdn.example.com/company/digitalsolusi.png"
+    },
+    {
+      "id": 102,
+      "title": "Frontend Developer Tibbia",
+      "organization": "Ipteks UMS",
+      "experience_type": "Project Pribadi",
+      "start_date": "2024-01-01",
+      "end_date": "2024-06-31",
+      "is_current": false,
+      "description": "Membuat desain UI/UX aplikasi konsultasi kesehatan TIBBIA berbasis web",
+      "technologies": ["Figma", "React", "Wordpress"],
+      "image_url": "https://cdn.example.com/logo/ukm-informatika.png"
+    },
+    {
+      "id": 103,
+      "title": "Big Data Analyst Yahoo Finance Dataset",
+      "organization": "Freelance Project",
+      "experience_type": "project",
+      "start_date": "2025-10-01",
+      "end_date": null,
+      "is_current": true,
+      "description": "Mengelola dataset dari yahoo finance menggunakan google cloud platforn forcasting harga saham",
+      "technologies": ["Python", "ARIMA", "Big Query"],
+      "image_url": "https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/google/google-original.svg"
+    }
+  ],
+
+  "statistics": {
+    "views_count": 80,
+    "profile_complete_percent": 89
+  }
+}
